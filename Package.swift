@@ -10,13 +10,12 @@ let package = Package(
     ],
     products: [
         .library(
-            name: "MLXUtilsLibrary",
-            targets: ["MLXUtilsLibrary"]
+            name: "MLXUtilsLibrary", type: .static, targets: ["MLXUtilsLibrary"]
         ),
     ],
     dependencies: [
         .package(url: "https://github.com/weichsel/ZIPFoundation.git", .upToNextMajor(from: "0.9.0")),
-        .package(url: "https://github.com/ml-explore/mlx-swift", from: "0.25.6")
+        .package(url: "https://github.com/muyouming/mlx-swift.git", branch: "static-linking")
     ],
     targets: [
         .target(
